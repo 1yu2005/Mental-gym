@@ -1,0 +1,24 @@
+{
+  "src": [
+    "pages/RootTabsPage",
+    "pages/ModuleLevelPage",
+    "pages/LevelPage",
+    "pages/QuizPage",
+    "pages/AchievementPage",
+    "pages/FavoriteListPage",
+    "pages/WhimsyMainPage",
+    "pages/WhimsyDetailPage",
+    "pages/ColorReactionTutorialPage",
+    "pages/ColorReactionGamePage",
+    "pages/ColorReactionRecordPage",
+    "pages/VisualMemoryTutorialPage",
+    "pages/VisualMemoryGamePage",
+    "pages/VisualMemoryRecordPage",
+    "pages/ReverseInstructionTutorialPage",
+    "pages/ReverseInstructionGamePage",
+    "pages/ReverseInstructionRecordPage",
+    "pages/QuickArithmeticTutorialPage",
+    "pages/QuickArithmeticGamePage",
+    "pages/QuickArithmeticRecordPage"
+  ]
+}

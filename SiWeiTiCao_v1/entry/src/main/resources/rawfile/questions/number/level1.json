@@ -1,0 +1,168 @@
+﻿{
+  "module": "number",
+  "level": 1,
+  "levelName": "入门级",
+  "totalQuestions": 20,
+  "questions": [
+    {
+      "id": "N-1-001",
+      "sequence": [2, 4, 6, 8, null],
+      "displaySequence": "2, 4, 6, 8, ?",
+      "options": [9, 10, 11, 12],
+      "correctIndex": 1,
+      "explanation": "规律：等差数列，公差为2。8 + 2 = 10"
+    },
+    {
+      "id": "N-1-002",
+      "sequence": [3, 6, 12, 24, null],
+      "displaySequence": "3, 6, 12, 24, ?",
+      "options": [36, 42, 48, 54],
+      "correctIndex": 2,
+      "explanation": "规律：等比数列，公比为2。24 × 2 = 48"
+    },
+    {
+      "id": "N-1-003",
+      "sequence": [20, 17, 14, 11, null],
+      "displaySequence": "20, 17, 14, 11, ?",
+      "options": [5, 7, 8, 9],
+      "correctIndex": 2,
+      "explanation": "规律：等差数列，公差为-3。11 - 3 = 8"
+    },
+    {
+      "id": "N-1-004",
+      "sequence": [1, 1, 2, 3, null],
+      "displaySequence": "1, 1, 2, 3, ?",
+      "options": [4, 5, 6, 7],
+      "correctIndex": 1,
+      "explanation": "规律：斐波那契数列，前两项之和等于下一项。2 + 3 = 5"
+    },
+    {
+      "id": "N-1-005",
+      "sequence": [5, 10, 15, 20, null],
+      "displaySequence": "5, 10, 15, 20, ?",
+      "options": [22, 24, 25, 30],
+      "correctIndex": 2,
+      "explanation": "规律：等差数列，公差为5。20 + 5 = 25"
+    },
+    {
+      "id": "N-1-006",
+      "sequence": [2, 6, 18, 54, null],
+      "displaySequence": "2, 6, 18, 54, ?",
+      "options": [108, 144, 162, 216],
+      "correctIndex": 2,
+      "explanation": "规律：等比数列，公比为3。54 × 3 = 162"
+    },
+    {
+      "id": "N-1-007",
+      "sequence": [30, 25, 20, 15, null],
+      "displaySequence": "30, 25, 20, 15, ?",
+      "options": [5, 10, 12, 15],
+      "correctIndex": 1,
+      "explanation": "规律：等差数列，公差为-5。15 - 5 = 10"
+    },
+    {
+      "id": "N-1-008",
+      "sequence": [2, 3, 5, 8, null],
+      "displaySequence": "2, 3, 5, 8, ?",
+      "options": [10, 11, 12, 13],
+      "correctIndex": 3,
+      "explanation": "规律：斐波那契数列，前两项之和等于下一项。5 + 8 = 13"
+    },
+    {
+      "id": "N-1-009",
+      "sequence": [4, 8, 12, 16, null],
+      "displaySequence": "4, 8, 12, 16, ?",
+      "options": [18, 20, 22, 24],
+      "correctIndex": 1,
+      "explanation": "规律：等差数列，公差为4。16 + 4 = 20"
+    },
+    {
+      "id": "N-1-010",
+      "sequence": [1, 4, 16, 64, null],
+      "displaySequence": "1, 4, 16, 64, ?",
+      "options": [128, 192, 256, 320],
+      "correctIndex": 2,
+      "explanation": "规律：等比数列，公比为4。64 × 4 = 256"
+    },
+    {
+      "id": "N-1-011",
+      "sequence": [50, 42, 34, 26, null],
+      "displaySequence": "50, 42, 34, 26, ?",
+      "options": [14, 16, 18, 20],
+      "correctIndex": 2,
+      "explanation": "规律：等差数列，公差为-8。26 - 8 = 18"
+    },
+    {
+      "id": "N-1-012",
+      "sequence": [1, 2, 4, 7, null],
+      "displaySequence": "1, 2, 4, 7, ?",
+      "options": [9, 10, 11, 12],
+      "correctIndex": 2,
+      "explanation": "规律：相邻差值依次为1,2,3，下一差值为4。7 + 4 = 11（差值递增数列）"
+    },
+    {
+      "id": "N-1-013",
+      "sequence": [6, 12, 18, 24, null],
+      "displaySequence": "6, 12, 18, 24, ?",
+      "options": [28, 30, 32, 36],
+      "correctIndex": 1,
+      "explanation": "规律：等差数列，公差为6。24 + 6 = 30"
+    },
+    {
+      "id": "N-1-014",
+      "sequence": [5, 15, 45, 135, null],
+      "displaySequence": "5, 15, 45, 135, ?",
+      "options": [270, 360, 405, 540],
+      "correctIndex": 2,
+      "explanation": "规律：等比数列，公比为3。135 × 3 = 405"
+    },
+    {
+      "id": "N-1-015",
+      "sequence": [80, 70, 60, 50, null],
+      "displaySequence": "80, 70, 60, 50, ?",
+      "options": [30, 35, 40, 45],
+      "correctIndex": 2,
+      "explanation": "规律：等差数列，公差为-10。50 - 10 = 40"
+    },
+    {
+      "id": "N-1-016",
+      "sequence": [1, 3, 6, 10, null],
+      "displaySequence": "1, 3, 6, 10, ?",
+      "options": [12, 13, 14, 15],
+      "correctIndex": 3,
+      "explanation": "规律：相邻差值依次为2,3,4，下一差值为5。10 + 5 = 15（差值递增数列）"
+    },
+    {
+      "id": "N-1-017",
+      "sequence": [7, 14, 21, 28, null],
+      "displaySequence": "7, 14, 21, 28, ?",
+      "options": [30, 32, 35, 42],
+      "correctIndex": 2,
+      "explanation": "规律：等差数列，公差为7。28 + 7 = 35"
+    },
+    {
+      "id": "N-1-018",
+      "sequence": [2, 8, 32, 128, null],
+      "displaySequence": "2, 8, 32, 128, ?",
+      "options": [256, 384, 512, 768],
+      "correctIndex": 2,
+      "explanation": "规律：等比数列，公比为4。128 × 4 = 512"
+    },
+    {
+      "id": "N-1-019",
+      "sequence": [45, 36, 27, 18, null],
+      "displaySequence": "45, 36, 27, 18, ?",
+      "options": [6, 7, 8, 9],
+      "correctIndex": 3,
+      "explanation": "规律：等差数列，公差为-9。18 - 9 = 9"
+    },
+    {
+      "id": "N-1-020",
+      "sequence": [0, 1, 1, 2, null],
+      "displaySequence": "0, 1, 1, 2, ?",
+      "options": [2, 3, 4, 5],
+      "correctIndex": 1,
+      "explanation": "规律：斐波那契数列，前两项之和等于下一项。1 + 2 = 3"
+    }
+  ]
+}

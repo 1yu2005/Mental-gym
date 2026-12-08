@@ -1,0 +1,36 @@
+# 依赖
+/node_modules
+/oh_modules
+
+# 本机配置
+/local.properties
+
+# IDE
+/.idea
+/.appanalyzer
+/.clangd
+/.clang-format
+/.clang-tidy
+
+# 构建产物
+**/build
+/.hvigor
+.cxx
+**/.test
+/.preview
+*.hap
+*.app
+*.hsp
+*.har
+
+# 编译缓存
+/.cache
+
+# DevEco AI 工作区（保留 plans 计划文档）
+/.deveco/*
+!/.deveco/plans/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
